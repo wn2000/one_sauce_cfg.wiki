@@ -35,10 +35,10 @@ The "LUNA" theme uses the following folders:
 
 The "bezel" folder is used by the emulator itself in game play.
 
-# How do I remove games?
+## How do I remove games?
 Simply remove the romsets in retrofe\collections\MAME\roms and they'll disappear from the menu. You can also remove the corresponding artworks to free up more space, but that's optional.
 
-# I see some games are in a wrong category, or I want to add a game to a particular category, how can I do that?
+## I see some games are in a wrong category, or I want to add a game to a particular category, how can I do that?
 Let's go by an example.
 
 So I found that "NBA Hang Time" is in the "Sports" genre, but "NBA Maximum Hang Time" is not. I then opened the file "`retrofe\collections\8 Sports\MAME.sub`", which is a plain text file, and yes "nbahangt" is in it but "nbamaxht" is not. So all I need to do is to add "nbamaxht" to the list, and voila it shows up in the "Sports" category.
@@ -47,7 +47,7 @@ The folder "`retrofe\collections`" contains all collections defined in this buil
 
 The sub-collection mechanism can actually do more than that. Like you can pull games from several different collections to make "my collection". For a thorough explanation on how collections work in RetroFE, see http://www.retrofe.nl/wiki/doku.php?id=collections .
 
-# I actually don't need the categories...How do I go straight into "All Games"?
+## I actually don't need the categories...How do I go straight into "All Games"?
 The "All Games" collection is defined by the folder "`retrofe\collections\02 ARCADE ALL`". Like other collections, it is also a sub-collection of "MAME", that happens to contain all games from its parent collection (an empty MAME.sub file means all titles from MAME). So to go straight into this collection, you just need to tell RetroFE that you want to start from there. Here are the steps:
 
 Open retrofe\settings.conf, find the line
