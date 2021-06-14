@@ -1,4 +1,4 @@
-# ONE saUCE CUSTOMIZATION FAQ:
+# One saUCE Customization FAQ:
 
 First of all, I'd like to say that the amount of customization you can do to this build is to the maximum extent allowed by RetroFE the software itself. Everything is on the USB, everything can be changed, and nothing is locked down. To get a good understanding of what RetrFE is capable of doing, please refer to the official documentation at http://www.retrofe.nl/wiki/doku.php . However, as the software used in this build contains certain customizations and features not found in the official source code, please communicate any bugs found to the builder first.Now some popular customizations:
 
