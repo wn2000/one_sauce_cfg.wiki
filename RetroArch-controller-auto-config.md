@@ -1,6 +1,6 @@
 # RetroArch controller auto-config
 
-RetroArch Official doc to automatic controller mapping: https://www.retroarch.com/index.php?page=controller-autoconfig
+RetroArch Official doc for automatic controller mapping: https://www.retroarch.com/index.php?page=controller-autoconfig
 
 Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
 
