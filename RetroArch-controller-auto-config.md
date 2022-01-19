@@ -17,7 +17,7 @@ Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
    If it's not possible to disconnect all existing controllers, don't worry, just pay attention in the next step to see which port the new controller is mapped to.
 3. Plug in the new controller to be mapped.
 
-   A pop up message appears saying "<controller name> (un)configured in port #1".
+   A pop up message appears saying "\<controller name\> (un)configured in port #1".
 
    In my case, when plugging in the HORI Apex wheel, it says "HORI Fighting Commander PS4-044 PC configured in port #1".
 
