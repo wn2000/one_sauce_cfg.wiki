@@ -5,19 +5,26 @@ RetroArch Official doc for automatic controller mapping: https://www.retroarch.c
 Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
 
 0. Copy the `retroarch.cfg` file in this repo to your retroarch folder to overwrite the existing one.
+
    There are some slight adjustments made in this .cfg, such as allowing all players to control the menu; do not save config at exit; and display advanced settings, etc. But most importantly, it sets all button/axis mappings to `null`. This is to avoid any interference with the autoconfig that we'll be doing here.
 1. Launch RetroArch
 2. Disconnect all controllers, and connect a keyboard.
+
    This is to make it simple so that the newly connected controller is mapped to port 1.
+
    The keyboard is needed so you can still maneuver around the menu before the controller is fully mapped.
+
    If it's not possible to disconnect all existing controllers, don't worry, just pay attention in the next step to see which port the new controller is mapped to.
 3. Plug in the new controller to be mapped.
+
    A pop up message appears saying "<controller name> (un)configured in port #1".
+
    In my case, when plugging in the HORI Apex wheel, it says "HORI Fighting Commander PS4-044 PC configured in port #1".
 
    If you are curious why that particular device shows up, please read on. Otherwise skip to step 4.
 
    So why it's recognized as a "HORI Fighting Commander"? As explained in the official doc linked above, when a controller is plugged in, RetroArch looks through each file in the directory `autoconfig/udev` (`udev` as we are using the `udev` input driver) for the closest match. It scores each .cfg file there by three things: the device name, the vendor id, and the product id. If no exact match is found, it picks the one with the highest score.
+
    In case of the HORI Apex wheel, the Linux system returns the following info:
    - device name: Generic X-Box pad
    - vendor id: 3853
@@ -31,6 +38,7 @@ Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
 
    It's a close match but not exact. And as it finds a matching .cfg, it shows "... configured in port...". Otherwise it would show "...unconfigured in port...".
 4. Bring up the RetroArch quickmenu, go back up one level and go into `Settings/Input/Port 1 Binds`.
+
    If you have other existing controllers connected, pay attention in step 3 which port the newly connected controller is mapped to. For example, if the popup says "...unconfigured in port #2", then go into `Settings/Input/Port 2 Binds` to find it.   
 5. Now scroll down to the section of current button mappings, and actually map each button/axis as needed.
 6. After that, scroll up to find the `Save auto config` item, and click on it. A popup message says "autoconfig file saved".
