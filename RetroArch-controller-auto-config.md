@@ -1,0 +1,1 @@
+# RetroArch controller auto-config
