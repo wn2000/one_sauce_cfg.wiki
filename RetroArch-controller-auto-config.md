@@ -37,7 +37,7 @@ Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
    - display name: HORI Fighting Commander PS4-044 PC
 
    It's a close match but not exact. And as it finds a matching .cfg, it shows "... configured in port...". Otherwise it would show "...unconfigured in port...".
-4. Bring up the RetroArch quickmenu, go back up one level and go into `Settings/Input/Port 1 Binds`.
+4. Bring up the RetroArch quickmenu (CTRL+F1), go back up one level (backspace) and go into `Settings/Input/Port 1 Binds`.
 
    If you have other existing controllers connected, pay attention in step 3 which port the newly connected controller is mapped to. For example, if the popup says "...unconfigured in port #2", then go into `Settings/Input/Port 2 Binds` to find it.   
 5. Now scroll down to the section of current button mappings, and actually map each button/axis as needed.
