@@ -42,7 +42,8 @@ Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
    If you have other existing controllers connected, pay attention in step 3 which port the newly connected controller is mapped to. For example, if the popup says "...unconfigured in port #2", then go into `Settings/Input/Port 2 Binds` to find it.   
 5. Now scroll down to the section of current button mappings, and actually map each button/axis as needed.
 6. After that, scroll up to find the `Save auto config` item, and click on it. A popup message says "autoconfig file saved".
-7. *IMPORTANT* On the same page, find the item that says `Reset all default`, and click on it.
+7. *IMPORTANT* On the same page, find the item that says `Bind Default All`, and click on it.
+   This is to avoid accidentally saving the settings to the global `retroarch.cfg` file.
 8. Exit RetroArch. Plug the USB drive to a PC to check the newly saved autoconfig file.
 9. On the PC, navigate to `retroarch/autoconfig/udev` folder, find the last modified file. It's named by the system-generated device name. In my case, the file saved in step 6 is named `Generic X-Box pad.cfg`.
 10. You can rename the file to your liking, e.g., "HORI_Apex_Wheel.cfg". RetroArch does not care the file name, only the file content matter.
