@@ -43,6 +43,7 @@ Here we'll use the "HORI Racing Wheel Apex for PS4/3/PC" as an example.
 5. Now scroll down to the section of current button mappings, and actually map each button/axis as needed.
 6. After that, scroll up to find the `Save auto config` item, and click on it. A popup message says "autoconfig file saved".
 7. *IMPORTANT* On the same page, find the item that says `Bind Default All`, and click on it.
+
    This is to avoid accidentally saving the settings to the global `retroarch.cfg` file.
 8. Exit RetroArch. Plug the USB drive to a PC to check the newly saved autoconfig file.
 9. On the PC, navigate to `retroarch/autoconfig/udev` folder, find the last modified file. It's named by the system-generated device name. In my case, the file saved in step 6 is named `Generic X-Box pad.cfg`.
